@@ -65,3 +65,17 @@ This is a Next.js visual storytelling/portfolio website that displays creative c
 - Feed items support multiple media types (image, video, audio)
 - Background effects are managed through dedicated components
 - Analytics tracking is centralized in `tracking/` directory
+
+## Agent skills
+
+### Issue tracker
+
+Issues tracked as local markdown files under `.scratch/<feature>/`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five canonical labels (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: root `CONTEXT.md` + `docs/adr/`. See `docs/agents/domain.md`.
