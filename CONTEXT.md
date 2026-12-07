@@ -26,6 +26,10 @@ _Avoid_: created date, made date
 A Post's first Media Item, standing in for the whole Post wherever it isn't shown in full.
 _Avoid_: thumbnail, preview
 
+**Unlisted**:
+A Post reachable only by its URL: shown in no View, sent to no Channel, hidden from search engines.
+_Avoid_: hidden, private, draft (drafts never exist on the site)
+
 ### Following
 
 **Channel**:
